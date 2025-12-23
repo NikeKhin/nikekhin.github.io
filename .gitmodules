@@ -1,0 +1,3 @@
+[submodule "themes/hba"]
+	path = themes/hba
+	url = https://github.com/hugo-sid/hugo-blog-awesome.git
