@@ -1,0 +1,7 @@
+baseURL = 'https://nikekhin.github.io/'
+languageCode = 'en-us'
+title = 'Nike`s talks'
+theme = 'hba'
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
