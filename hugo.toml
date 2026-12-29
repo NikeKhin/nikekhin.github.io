@@ -1,6 +1,6 @@
 baseURL = 'https://nikekhin.github.io/'
 locale = 'en-US'
-title = 'Nike`s talks'
+title = 'Nike Khin, Software Architect'
 theme = 'paper'
 
 [caches]
