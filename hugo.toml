@@ -3,6 +3,9 @@ locale = 'en-US'
 title = 'Nike Khin, Software Architect'
 theme = 'paper'
 
+[params]
+  github = 'NikeKhin'
+
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
